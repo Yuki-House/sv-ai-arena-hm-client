@@ -1,0 +1,32 @@
+:is(.battle-open,.cards-open) :is(#plate,.rank-layer,.ui-pen,#hiBg,#hiSpine){visibility:hidden}
+.card-hall{display:none;position:absolute;inset:0;z-index:1;isolation:isolate;
+  --hall:url("https://shadowverse-wb.com/uploads/fankit/chs/24f20ac11bd4c64c5b221f5c1b5caef7.png");
+  background:linear-gradient(#c2865e65,#f2b8952e 54%,#311a2240 79%,#190e1be8 98%),var(--hall) center/cover,#432f43}
+.cards-open #decks[hidden] + #catalogue[hidden] + .card-hall{display:block}
+.card-hall h2{position:absolute;top:4.3%;left:1.45%;margin:0;display:flex;align-items:center;gap:.7cqw;
+  font:2.1cqw var(--ui-serif);color:#fff3dc;text-shadow:0 0 .5cqw #ff718a;filter:drop-shadow(0 0 .35cqw #ff97a5)}
+.card-hall h2:before{content:"";position:absolute;z-index:-1;left:-2cqw;width:19cqw;height:3cqw;
+  background:radial-gradient(ellipse,#ffbac584,transparent 69%);transform:rotate(-4deg)}
+.card-hall h2 svg{width:3.1cqw;filter:brightness(1.28) drop-shadow(0 0 .2cqw #ff6c86);mix-blend-mode:screen}
+.card-options{position:absolute;inset:15.8% 6% 20%;display:flex;justify-content:space-between}
+.card-option{position:relative;text-align:center;text-decoration:none;width:30.8%;padding:0;border:0;background:none;cursor:pointer;color:#fff1dc;
+  filter:drop-shadow(0 .25cqw .65cqw #0a031690);transition:transform .17s,filter .17s}
+.card-option svg,.card-option span{position:absolute;z-index:1;pointer-events:none}
+.card-art image{filter:brightness(1.06) contrast(.96)}
+.card-art{display:block;inset:0;width:100%;height:100%;overflow:visible}
+.card-option span{left:0;right:0;top:79.8%;font:1.74cqw/1.4 var(--ui-serif);letter-spacing:.07em;text-shadow:0 .1cqw .2cqw #271321}
+.card-option:is(:hover,:focus-visible){transform:translateY(-.45cqw);filter:drop-shadow(0 0 .6cqw #ffedb9aa) brightness(1.12);outline:none}
+.card-option:active{transform:scale(.985)}
+.battle-open .battle-hall{display:block}
+.battle-hall{display:none;position:absolute;inset:0;z-index:1;isolation:isolate;color:#ffefd0;
+  background:linear-gradient(#27140f22,transparent 70%,#180e0bd9),url("../../assets/battle/bg_layer2roommatch.webp") center/100% auto,#392319}
+.battle-hall h2{position:absolute;top:4.8%;left:1.55%;display:flex;align-items:center;gap:.8cqw;margin:0;
+  font:2.1cqw var(--ui-serif);text-shadow:0 0 .55cqw #ffb65f}
+.battle-hall h2:before{content:"";position:absolute;inset:-12% -180% -12% -50%;z-index:-1;background:radial-gradient(ellipse,#ffc67460,transparent 70%)}
+.battle-hall h2 svg{width:2.65cqw;filter:drop-shadow(0 0 .3cqw #ff9349)}
+#randomMatch{position:absolute;left:36.5%;width:27%;top:15.5%;height:64%;isolation:isolate}
+#randomMatch:before{content:"";position:absolute;inset:3.4% .7% 3%;background:linear-gradient(#2d060d61,transparent 52%,#39120be0 78%,#853326cc),
+  url("../../assets/battle/bg_layer2rankedmatch.webp") center 44%/auto 215%;box-shadow:inset 0 0 3cqw #320d07}
+#randomMatch img{position:absolute;top:2.5%;width:95%;left:2.5%;filter:drop-shadow(0 0 .7cqw #459affaf);pointer-events:none}
+#randomMatch span{text-shadow:0 0 .4cqw #ffad88}
+@media(prefers-reduced-motion:reduce){.card-option{transition:none}}

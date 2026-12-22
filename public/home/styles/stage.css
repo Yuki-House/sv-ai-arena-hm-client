@@ -1,0 +1,53 @@
+:root{
+  --ink:#1f2430;
+  --ui-serif:"KaiTi","STKaiti","楷体","FangSong","STFangsong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+}
+*{box-sizing:border-box}
+html,body{
+  margin:0;background:#090d16;color:var(--ink);
+  font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",system-ui,-apple-system,"PingFang SC",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+body{
+  display:grid;place-items:center;
+  height:100vh;height:100dvh;overflow:hidden;
+}
+.stage{
+  position:relative;
+  width:min(100vw, calc(100vh * 16 / 9));
+  width:min(100vw, calc(100dvh * 16 / 9));
+  aspect-ratio:16 / 9;
+  background:#0b1020;
+  container-type:inline-size;
+  overflow:hidden;
+  cursor:pointer;
+  user-select:none;
+}
+
+.layer{position:absolute;inset:0;width:100%;height:100%}
+.hi-bg{object-fit:cover;pointer-events:none}
+.hi-spine{z-index:1;background:transparent}
+.hi-spine > div,
+.hi-spine canvas{position:absolute;inset:0;width:100% !important;height:100% !important}
+.hi-spine .spine-player{background:transparent !important}
+.hi-spine .spine-player-controls,
+.hi-spine .spine-player-overlay{display:none !important}
+
+.ui-layer{position:absolute;inset:0;z-index:2;pointer-events:none;--px:calc(100cqw / 1600)}
+.ui-btn{
+  position:absolute;display:block;padding:0;border:0;background:none;
+  pointer-events:auto;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, filter .15s ease;
+}
+.ui-btn svg{display:block;width:100%;height:100%;overflow:visible;
+  filter:drop-shadow(0 .1cqw .26cqw rgba(5,14,28,.55));
+  transition:filter .15s ease;}
+.ui-btn:hover svg{filter:drop-shadow(0 .1cqw .3cqw rgba(5,14,28,.6)) brightness(1.09)}
+.ui-btn:active{transform:scale(.93)}
+.ui-btn:focus-visible{outline:calc(1.5*var(--px)) solid #7dd3fc;outline-offset:calc(3*var(--px));border-radius:calc(4*var(--px))}
+
+.ui-grid{left:calc(1493.3*var(--px));top:calc(43.3*var(--px));width:calc(49.17*var(--px));height:calc(49.17*var(--px))}
+.ui-pen{left:calc(1481.7*var(--px));top:calc(120.8*var(--px));width:calc(74.17*var(--px));height:calc(62.5*var(--px))}
+.stage.drawer-open .ui-layer{z-index:5}
+.stage.drawer-open .ui-grid{visibility:hidden;opacity:0;pointer-events:none}
+.stage.drawer-open .ui-pen svg{filter:drop-shadow(0 calc(1*var(--px)) calc(3*var(--px)) rgba(4,12,24,.72)) brightness(1.06)}

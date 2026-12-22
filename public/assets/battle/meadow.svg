@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#78add8"/><stop offset=".24" stop-color="#fffde6"/><stop offset="1" stop-color="#98c175"/>
+    </linearGradient>
+    <linearGradient id="plain" x2=".1" y2="1">
+      <stop stop-color="#efffae"/><stop offset=".58" stop-color="#afd567"/><stop offset="1" stop-color="#779440"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2=".9" y2=".5">
+      <stop stop-color="#84ae65"/><stop offset=".42" stop-color="#437459"/><stop offset="1" stop-color="#193e41"/>
+    </linearGradient>
+    <radialGradient id="trail" cx="0" cy=".85" r=".97">
+      <stop stop-color="#ffdfab"/><stop offset=".38" stop-color="#ffeac2"/><stop offset=".59" stop-color="#d9e992"/>
+      <stop offset=".81" stop-color="#a4ca59"/><stop offset="1" stop-color="#608c50"/>
+    </radialGradient>
+    <filter id="cloud" x="-10%" y="-100%" width="120%" height="300%">
+      <feTurbulence baseFrequency=".009 .036" numOctaves="4" result="wind"/>
+      <feDisplacementMap in="SourceGraphic" in2="wind" scale="85"/>
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".13" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="needles" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence baseFrequency=".25 .14" numOctaves="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="11"/>
+      <feGaussianBlur stdDeviation=".68"/>
+    </filter>
+    <g id="fir">
+      <path d="M-2 0v-73h4V0" fill="#524b36"/>
+      <path fill="url(#leaf)" d="M0-151l6 24-3-1 11 22-6-3 11 27-7-4 12 25-9-3 14 25-10-4 15 24-17-4 6 8-24-5-29 5 9-10-14 5 18-25-10 5 13-27-9 5 10-25-6 4 10-30-6 6Z"/>
+      <path fill="#d0e38b" opacity=".25" d="M0-151l-12 47 7-5-14 31 10-7-16 33 12-7-18 35 23-18-3 12 15-29-8 5 6-36-7 6Z"/>
+    </g>
+    <g id="copse">
+      <use xlink:href="#fir" transform="translate(5 -7) scale(.64 .73)"/>
+      <use xlink:href="#fir" transform="translate(51 -6) scale(.86 1.23)"/>
+      <use xlink:href="#fir" transform="translate(84 8) scale(.63 .8)"/>
+      <use xlink:href="#fir" transform="translate(115 -8) scale(.5 .64)"/>
+      <use xlink:href="#fir" transform="translate(152 0) scale(1.1 1.03)"/>
+      <use xlink:href="#fir" transform="translate(189 13) scale(.59 .91)"/>
+      <use xlink:href="#fir" transform="translate(27 19) scale(.74 .55)"/>
+    </g>
+    <g id="ridge">
+      <use xlink:href="#copse"/>
+      <use xlink:href="#copse" transform="translate(360 -14) scale(-.86 .74)"/>
+      <use xlink:href="#copse" transform="translate(400 7) scale(.85 1.15)"/>
+      <use xlink:href="#copse" transform="translate(553 4) scale(1.16 .8)"/>
+    </g>
+    <pattern id="grass" width="69" height="44" patternUnits="userSpaceOnUse">
+      <path fill="#ffffb6" d="M15 38 0 23l14 9-5-23 10 22 7-14-6 20M51 17 41 5l10 8L55 0l2 12 10-4-10 9"/>
+      <path fill="#576b22" d="M31 27q11 6 12 15l-6-3M5 12 2 2l7 10"/>
+    </pattern>
+  </defs>
+  <g transform="translate(0 -128) scale(1 1.24)">
+  <path fill="url(#sky)" d="M0 0H1600V900H0Z"/>
+  <path filter="url(#cloud)" fill="#fff" opacity=".84" d="M-50 0Q145 0 246 44L85 69 0 58ZM229 0H978L726 21 650 44 446 27ZM733 82Q995-3 1237 34L991 50ZM1207 9 1650-20V71Z"/>
+  <path fill="#97b5b9" d="m0 100 200-21 181 25 197-19 245 32 413-24 210-12 154 26v202H0"/>
+  <path fill="#abb08b" d="M0 111 323 99 594 119 838 72 858 117 1212 115 1529 60 1569 121 1600 123V301H0Z"/>
+  <path fill="#f6ffc4" d="M0 107 323 96 594 111 838 72 806 89 599 135 203 118H0ZM967 119 1212 110 1529 60 1507 72 1239 132Z"/>
+  <path fill="url(#plain)" d="M0 140Q251 108 594 161T1067 139L1362 150 1600 127V521H0Z"/>
+  <g filter="url(#needles)">
+    <g opacity=".45"><use xlink:href="#ridge" transform="translate(44 187) scale(.84 .56)"/><use xlink:href="#ridge" transform="translate(743 199) scale(.68 .47)"/><use xlink:href="#ridge" transform="translate(1234 181) scale(.54 .41)"/></g>
+    <g opacity=".58">
+      <use xlink:href="#ridge" transform="translate(-90 160) scale(.59 .41)"/>
+      <use xlink:href="#ridge" transform="translate(640 157) scale(.52 .32)"/>
+      <use xlink:href="#ridge" transform="translate(1250 151) scale(.49 .32)"/>
+    </g>
+    <g opacity=".79"><use xlink:href="#ridge" transform="translate(-21 204) scale(.99 1.14)"/><use xlink:href="#copse" transform="translate(726 202) scale(.74 .8)"/><use xlink:href="#ridge" transform="translate(1015 212) scale(.92 .95)"/></g>
+  </g>
+  </g>
+  <path fill="#92b7d3" d="M0 285Q531 413 962 337T1600 382V716H0Z"/>
+  <path fill="url(#plain)" d="M0 472Q330 408 735 496T1600 415V900H0Z"/>
+  <g filter="url(#needles)">
+    <use xlink:href="#ridge" transform="translate(626 765) scale(1.63 1.97)"/>
+    <use xlink:href="#copse" transform="translate(1011 831) scale(2.6 1.52)"/>
+    <use xlink:href="#copse" transform="translate(1170 968) scale(2.15 1.87)"/>
+  </g>
+  <g fill="url(#trail)"><path id="hill" d="M0 401Q310 465 546 547T934 693Q1095 789 1350 900H0Z"/></g>
+  <use xlink:href="#hill" fill="url(#grass)" opacity=".06" filter="url(#needles)" style="mix-blend-mode:multiply"/>
+  <path fill="url(#grass)" opacity=".13" filter="url(#needles)" d="M0 360Q600 501 984 659L1499 900H635Q375 579 0 530Z"/>
+  <path fill="#fff" filter="url(#grain)" opacity=".32" style="mix-blend-mode:soft-light" d="M0 0H1600V900H0Z"/>
+</svg>

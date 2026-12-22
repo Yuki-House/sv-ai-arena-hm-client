@@ -1,0 +1,117 @@
+.match{
+  --ui-serif:"KaiTi","STKaiti","楷体","FangSong","STFangsong","Noto Serif SC","Source Han Serif SC","SimSun","Noto Serif CJK SC",serif;
+  position:fixed;inset:0;margin:auto;padding:0;border:0;width:100cqw;height:56.25cqw;
+  max-width:none;max-height:none;overflow:hidden;cursor:default;
+  background:#bcd894;isolation:isolate;
+  font:1.5cqw/1.22 var(--ui-serif);color:#fff3d8;text-shadow:0 .1cqw .22cqw #180b04,0 0 .18cqw #30150a
+}
+.match::before{
+  content:"";position:absolute;inset:-.35cqw;z-index:-1;filter:blur(.12cqw);
+  background:linear-gradient(180deg,#fffce84a,transparent 22% 86%,#24180699),url("../../assets/battle/meadow.svg") center/cover
+}
+.match::backdrop{background:#090d16}
+.match button{padding:0;border:0;color:inherit;font:inherit;text-shadow:inherit;cursor:pointer;background:none}
+.match button:hover,.rank-btn:hover{filter:brightness(1.16)}
+.match button:active{scale:.98}
+.match :focus-visible,.rank-btn:focus-visible{outline:.16cqw solid #b6ffff;outline-offset:.15cqw}
+.match .match-back{
+  position:absolute;left:3.3%;top:4.5%;height:5.2%;width:31%;
+  display:flex;align-items:center;gap:1.35cqw;padding-left:.42cqw;
+  font-size:2cqw;letter-spacing:.08em;color:#fff6ec;
+  text-shadow:0 .12cqw .16cqw #0c1218,0 0 .48cqw #051621;
+  background:linear-gradient(90deg,transparent,#102e3cd9 13%,#102e3cdb 53%,transparent),
+    linear-gradient(90deg,transparent,#082238 10%,transparent) top/100% .2cqw no-repeat,
+    linear-gradient(90deg,transparent,#082238 10%,transparent) bottom/100% .2cqw no-repeat
+}
+.match-back svg{width:2.6cqw;filter:drop-shadow(0 .09cqw .16cqw #120f10)}
+.match .match-back:focus-visible{outline:none}
+.match-back:focus-visible svg{filter:drop-shadow(0 0 .34cqw #ffe5a8) brightness(1.36)}
+.match-panel{
+  --flag:url("../../assets/battle/utx_btn_achievement_icon02_l_add.webp");
+  position:absolute;inset:15.6% -1% 18.8% 2.7%;border:.15cqw solid #e6c68b;
+  box-shadow:0 .7cqw 2.2cqw #16130dc9;
+  background:radial-gradient(ellipse at 69% 81%,#ebbd56bf,transparent 46%),
+    radial-gradient(ellipse at 9% 27%,#190f06db,transparent 61%),
+    linear-gradient(#463409f5,#432e03f5 53%,#82570fe0 83%,#513107ed)
+}
+.match-panel:before,.match-panel:after{
+  content:"";position:absolute;left:61%;width:7.5cqw;height:1.2cqw;z-index:1;
+  background:linear-gradient(#fff3d3,#c49855 50%,#ffe3a6);
+  clip-path:polygon(0 50%,22% 30%,36% 46%,50% 0,64% 46%,78% 30%,100% 50%,78% 70%,64% 54%,50% 100%,36% 54%,22% 70%)
+}
+.match-panel:before{top:-.68cqw}
+.match-panel:after{bottom:-.68cqw}
+
+.match-seal{
+  position:absolute;left:70%;top:50%;transform:translate(-50%,-50%);width:37%;aspect-ratio:1;
+  border-radius:50%;border:.12cqw solid #ffecb910;
+  box-shadow:inset 0 0 0 5.5cqw #34260b0d,inset 0 0 0 5.6cqw #f6c66310
+}
+.match-seal::before,.match-mode h2::before{
+  content:"";background:var(--flag) center/contain no-repeat;
+  filter:grayscale(1) sepia(1) saturate(1.55)
+}
+.match-seal::before{position:absolute;inset:8%;opacity:.12;mix-blend-mode:screen}
+.match-art{position:absolute;inset:-6% 30% 0 0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 13% 79%,transparent)}
+.match-art img{position:absolute;left:9%;top:1%;width:94%;transform:translateY(calc(-1 * var(--crop)));filter:url(#dkDetail) drop-shadow(.45cqw .22cqw .65cqw #190c08a6)}
+.match img[hidden]{display:none}
+.match-mode{position:absolute;top:0;left:3%;width:23%;background:linear-gradient(90deg,#1c0d0726,transparent)}
+.match-mode h2{
+  display:flex;align-items:center;height:3.7cqw;margin:0;padding-left:2.45cqw;
+  font:2.08cqw var(--ui-serif);color:#f9dea0;letter-spacing:.06em;
+  text-shadow:0 .1cqw .16cqw #331905,0 0 .48cqw #e9b346;
+  background:radial-gradient(ellipse 50% 7% at 41% 100%,#ffe899,transparent),
+    radial-gradient(ellipse at 41% 100%,#c08909d9,transparent 72%)
+}
+.match-mode h2::before{width:2.97cqw;aspect-ratio:1;margin-right:.36cqw}
+.match-mode p{margin:1.2cqw 0 1cqw 2.55cqw;font-size:1.32cqw}
+.match-deck{position:absolute;left:5.6%;bottom:9.3%;width:19.6%}
+.match-deck>div:first-child{display:flex;justify-content:space-between;align-items:center;height:2.32cqw;margin-bottom:2.2cqw;padding-left:1cqw;
+  border-left:.2cqw solid #ffe4a3;background:linear-gradient(90deg,#3a1b06ee,#986409ef 62%,transparent)}
+.match .match-start,.match-deck>div:first-child button,.match-picker button{
+  display:inline-grid;place-items:center;line-height:1;vertical-align:middle
+}
+.match-deck>div:first-child button,.match-picker button{
+  width:7.65cqw;height:3.1cqw;border:.14cqw solid #ebcd94;border-radius:.38cqw;
+  background:radial-gradient(ellipse at 50% 150%,#4cadd0,transparent 65%),linear-gradient(#102234,#245369);
+  box-shadow:0 0 0 .14cqw #181523,inset 0 0 0 .21cqw #152333,inset 0 0 0 .3cqw #accac6
+}
+.match-deck .dk-slot{aspect-ratio:10/3}
+.match-deck .dk-slot button{position:absolute;inset:0;width:100%;height:100%;background:#201818;border:.12cqw solid #ead2a0;box-shadow:0 .15cqw .5cqw #190b08}
+.match-rating{position:absolute;left:60.25%;top:2%;width:19.5%;text-align:center}
+.match-badge{position:relative;height:15.85cqw;margin-bottom:-.65cqw;filter:drop-shadow(0 .15cqw .32cqw #221109)}
+.match-badge img,.match-badge svg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.match-badge svg{width:65%;margin:auto}
+.match-rating strong{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;font-size:2.44cqw;margin-inline:-12%;padding-inline:.2cqw;
+  color:#ffddc6;-webkit-text-stroke:.24cqw #371911;paint-order:stroke fill;line-height:1.6}
+.match-rating>div:last-child{display:flex;justify-content:space-between;align-items:baseline;margin-top:.48cqw;padding:.45cqw;
+  border-block:.07cqw solid #ffde98bb;background:linear-gradient(90deg,transparent,#4927087d,transparent)}
+.match-rating b{font:2.1cqw Georgia,serif}
+
+.match .match-start{
+  position:absolute;right:4.65%;bottom:6.4%;width:13.25cqw;aspect-ratio:1;border-radius:50%;isolation:isolate;
+  font-size:2.35cqw;letter-spacing:.08em;text-indent:.08em;color:#fff5da;
+  text-shadow:0 .12cqw .2cqw #011044,0 0 .45cqw #00276b;
+  filter:drop-shadow(0 .18cqw .34cqw #241708)
+}
+.match-start::before,.match-start::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%}
+.match-start::before{
+  background:url("../../assets/battle/sactx-0-1024x512-BC7-Practice-13f11294.webp") 1.66% 3.7% / 346% 173% no-repeat;
+  filter:saturate(1.55) contrast(1.12)
+}
+.match-start::after{
+  inset:10%;mix-blend-mode:hard-light;
+  background:radial-gradient(ellipse at 50% 104%,#cdffff 4%,#03ecff 23%,transparent 53%),
+    linear-gradient(#000e788f,#005cf7ba 52%,#008ae9aa)
+}
+.match-picker{padding:2cqw;color:#ffeaca;text-align:center;border:.16cqw solid #ebcb91;background:linear-gradient(#42291b,#211716)}
+.match-picker::backdrop{background:#09041199}
+.match-picker select{display:block;width:32cqw;margin:1cqw 0 1.5cqw;background:#110c0a;color:inherit;font:inherit}
+.match-picker option{padding:.5cqw}
+.match-picker button{margin:0 .5cqw}
+
+.dk-match-review{
+  position:fixed;inset:0;margin:auto;padding:0;border:0;width:100cqw;height:56.25cqw;
+  max-width:none;max-height:none;overflow:hidden;background:transparent
+}
+.dk-match-review::backdrop{background:transparent}

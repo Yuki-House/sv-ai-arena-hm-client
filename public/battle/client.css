@@ -1,0 +1,25 @@
+.match .battle-session {
+  position: fixed; inset: 0; margin: auto; padding: 0;
+  width: min(100vw,177.77778dvh); height: min(100dvh,56.25vw);
+  max-width: none; max-height: none; border: 0; background: transparent;
+  color: #fff4d4; font-family: var(--ui-serif); container-type: inline-size;
+}
+.match .battle-session[open] { display: grid; place-items: center }
+.battle-session::backdrop { background: #020710af; backdrop-filter: blur(3px) }
+.battle-session iframe { width: 100%; height: 100%; display: block; border: 0 }
+.match .battle-session section {
+  text-align: center; width: 62cqw; padding: 2.4cqw;
+  background: radial-gradient(ellipse at bottom,#164263,#121928 76%);
+  border: .16cqw solid #d5be8f; box-shadow: 0 1cqw 4cqw #000b, inset 0 0 0 .38cqw #0c1a28;
+  outline: 1px solid #aa9271; outline-offset: -.55cqw;
+}
+.match .battle-session h2 { margin: 0; font: bold 2.5cqw var(--ui-serif); color: #ffdf9c }
+.match .battle-session p { font: 1.8cqw/1.7 var(--ui-serif); margin: 2cqw auto 3cqw; white-space: pre-line }
+.match .battle-session button {
+  position: static; font: 1.8cqw var(--ui-serif); color: ivory; text-shadow: 0 1px 3px #06122f;
+  margin: 0 .4cqw; padding: .7cqw 1cqw; width: 16cqw; cursor: pointer;
+  background: linear-gradient(#122035,#175475); border: .17cqw solid #e6d9b5; border-radius: .6cqw;
+  box-shadow: inset 0 0 0 .2cqw #001632, inset 0 0 0 .27cqw #daeaff99, 0 .2cqw .7cqw #000a;
+}
+.match .battle-session button:last-child { background: linear-gradient(#095088,#09b8e7 80%,#91edfe) }
+.match .battle-session button:hover { filter: brightness(1.25) }
